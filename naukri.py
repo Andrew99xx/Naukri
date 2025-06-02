@@ -2,6 +2,7 @@
 # -*- coding: utf-8 -*-
 """Naukri Daily update - Using Chrome"""
 
+import utils.session
 import io
 import logging
 import os

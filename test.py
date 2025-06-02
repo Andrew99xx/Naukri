@@ -5,6 +5,8 @@ import io
 from pypdf import PdfReader, PdfWriter
 
 
+import utils.transport
+import utils.session
 class Test(unittest.TestCase):
     def test_naukri(self):
         (status, driver) = naukri.naukriLogin(headless=True)
